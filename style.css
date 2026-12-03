@@ -137,3 +137,12 @@ h1,h2,h3{color:var(--deep)}
 .wa-float svg{width:25px;height:25px;fill:currentColor;stroke:none}
 @media(max-width:900px){.bar{min-height:96px}.bar .logo img{width:80px;height:80px}}
 @media(max-width:600px){.bar{min-height:88px}.bar .logo img{width:72px;height:72px}}
+
+/* v2.0.0: real logo (PNG) + correct WhatsApp glyph */
+.bar .logo img{width:auto;height:84px;max-width:none;object-fit:contain}
+.foot .logo img{height:90px;width:auto;background:transparent;padding:0;border-radius:0}
+.wa-btn svg,.wa-float svg,.btn-ghost-light svg{fill:currentColor;stroke:none}
+.wa-btn svg{width:30px;height:30px}
+.wa-float svg{width:28px;height:28px}
+@media(max-width:900px){.bar .logo img{height:72px;width:auto}}
+@media(max-width:600px){.bar .logo img{height:60px;width:auto}}
