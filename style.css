@@ -72,3 +72,59 @@ label.check{flex-direction:row;align-items:center;gap:.6rem}label.check input{wi
 @media(max-width:900px){.menu-btn{display:block}.nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:1rem 4%;flex-direction:column;align-items:stretch;gap:1rem;max-height:80vh;overflow:auto}.nav.open{display:flex}.nav ul{flex-direction:column;gap:0}.nav ul a{padding:.8rem 0}.sub{position:static;display:block;border:0;box-shadow:none;padding:0 0 0 1rem}.has-sub>a svg{display:none}.hero-in,.split,.orow,.foot{grid-template-columns:1fr;gap:2rem}.rgrid,.vgrid,.ogrid{grid-template-columns:1fr}.nav-cta{justify-content:space-between}}
 @media(max-width:600px){.cgrid,.pgrid,.steps,.cgrid.c4{grid-template-columns:1fr 1fr;gap:.8rem}.fgrid{grid-template-columns:1fr}.sec{padding:3.5rem 0}.trust li{padding:0 .8rem}.wa-float span{display:none}.wa-float{padding:.9rem}.steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+
+/* Baker's Club v1.1.0 — bright, joyful bakery palette */
+:root{
+ --choc:#d83d70;--deep:#4a2432;--caramel:#ff805e;--cream:#fff8ed;
+ --blush:#fff0f3;--ink:#35232b;--muted:#78636b;--line:#f1dce1;
+ --white:#fff;--r:16px;
+}
+body{background:#fff}
+h1,h2,h3{color:var(--deep)}
+.site-header{box-shadow:0 4px 22px rgba(74,36,50,.05)}
+.nav ul a[aria-current],.nav ul a:hover{color:var(--choc)}
+.wa-btn{border-color:#20b65a;color:#159447;background:#f0fff5}
+.wa-btn:hover{background:#e2ffed}
+.btn{border-radius:999px}
+.btn-solid{background:var(--choc);border-color:var(--choc);box-shadow:0 7px 18px rgba(216,61,112,.18)}
+.btn-solid:hover{background:#b92e5b;border-color:#b92e5b}
+.btn-line{border-color:#f3b7c8;color:var(--choc)}
+.btn-line:hover{background:var(--blush)}
+.kicker{color:var(--choc)}
+.kicker:after{background:var(--caramel)}
+.hero{background:radial-gradient(circle at 82% 35%,#ffe4a8 0,transparent 29%),linear-gradient(135deg,#fff8ed 0%,#fff0f3 100%)}
+.page-hero{background:linear-gradient(110deg,#fff0f3,#fff8ed);border-color:#f6dce4}
+.tint{background:#fff8ed}
+.ccard{border-color:#f4dfe4;box-shadow:0 8px 24px rgba(74,36,50,.035)}
+.ccard:hover{border-color:var(--caramel);transform:translateY(-3px)}
+.pcard{border-color:#f3dfe4;box-shadow:0 10px 28px rgba(74,36,50,.06)}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(74,36,50,.11)}
+.n{background:var(--caramel);color:#4a2432}
+.steps li{border-color:var(--caramel)}
+.band{background:linear-gradient(110deg,#d83d70,#f16c75 65%,#ff805e)}
+.site-footer{background:#4a2432}
+.wa-float{background:#20b65a;min-width:56px;min-height:56px;justify-content:center;box-shadow:0 10px 28px rgba(14,130,62,.25)}
+.wa-float:hover{background:#159447}
+.wa-btn svg,.wa-float svg,.btn svg{display:block;flex:0 0 auto;width:24px;height:24px;max-width:none;overflow:visible}
+.wa-float span{white-space:nowrap}
+.ph{position:relative;overflow:hidden;background-color:#f7dce4;background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff}
+.ph span{position:relative;z-index:1;padding:.45rem .8rem;border-radius:999px;background:rgba(53,35,43,.62);color:#fff;font-weight:600;backdrop-filter:blur(4px);text-shadow:none}
+.ph.hero-ph{background-image:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=85')}
+.ph[aria-label*="Chocolate"]{background-image:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85')}
+.ph[aria-label*="Strawberry"]{background-image:url('https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=85')}
+.ph[aria-label*="Red Velvet"]{background-image:url('https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=900&q=85')}
+.ph[aria-label*="Cheesecake"]{background-image:url('https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=85')}
+.ph[aria-label*="Birthday"],.ph[aria-label*="Birthdays"]{background-image:url('https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=1000&q=85')}
+.ph[aria-label*="Weddings"]{background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=85')}
+.ph[aria-label*="Anniversar"]{background-image:url('https://images.unsplash.com/photo-1558301211-0d8c8ddew?auto=format&fit=crop&w=1000&q=85')}
+.ph[aria-label*="Baby"]{background-image:url('https://images.unsplash.com/photo-1558636508-e0db3814bd1d?auto=format&fit=crop&w=1000&q=85')}
+.ph[aria-label*="Festival"]{background-image:url('https://images.unsplash.com/photo-1548907040-4d42bfc9e8e5?auto=format&fit=crop&w=1000&q=85')}
+.ph[aria-label*="Corporate"]{background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1000&q=85')}
+.ph[aria-label*="decorat"]{background-image:url('https://images.unsplash.com/photo-1557979619-445218f326b9?auto=format&fit=crop&w=1000&q=85')}
+.ph[aria-label*="Gallery"]{background-image:url('https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85')}
+.ph[aria-label*="Custom"]{background-image:url('https://images.unsplash.com/photo-1557925923-cd4648e211a0?auto=format&fit=crop&w=900&q=85')}
+.ph[aria-label*="Image placeholder"]{background-image:url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=900&q=85')}
+@media(hover:hover){.ccard,.pcard{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}}
+@media(max-width:900px){.nav{box-shadow:0 18px 28px rgba(74,36,50,.08)}}
+@media(max-width:600px){.hero{padding:2.7rem 0}.wa-float{width:56px;height:56px;padding:.85rem}.wa-float span{display:none}}
